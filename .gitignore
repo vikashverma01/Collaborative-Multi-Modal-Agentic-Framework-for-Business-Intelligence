@@ -1,0 +1,62 @@
+# Environment files
+.env
+*.env
+env/
+env/*.local
+env.local
+
+# Python-specific
+__pycache__/
+*.py[cod]
+*.sqlite
+*.db
+
+# Logs
+*.log
+logs/
+
+# IDE/Editor-specific
+.vscode/
+.idea/
+.DS_Store
+
+# Node.js-specific
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+dist/
+build/
+coverage/
+*.egg-info/
+*.egg
+
+# OS-specific
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+
+.env
+__pycache__/    
+.vscode/
+.DS_Store
+env.local
+env/
+env/*.local
+*.env
+*.log
+logs/
+*.sqlite
+*.db
+node_modules/
+dist/
+
+data/
+build/
